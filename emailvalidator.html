@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SignUp</title>
+    <link rel="stylesheet" href="signupstyle.css" />
+  </head>
+  <body>
+    <form action="#">
+      <div class="bg">
+        <div class="container">
+          <div class="header">SignUp</div>
+          <div class="main">
+            <!--  Full Name Field -->
+            <div class="flname info">
+              <label for="flname">Full Name</label>
+              <div class="tickcross">
+                <input type="text" id="flname" placeholder="Enter your name" />
+                <span class="tick ntick"></span>
+              </div>
+              <span id="errorName" class="error"></span>
+            </div>
+            <!--  email Field -->
+            <div class="email info">
+              <label for="email">Email</label>
+              <div class="tickcross">
+                <input type="email" id="email" placeholder="xyz123@gmail.com" />
+                <span class="tick etick"></span>
+              </div>
+              <span id="errorEmail" class="error"></span>
+            </div>
+
+            <!--  Password Field -->
+            <div class="psd info">
+              <label for="psd">Password</label>
+              <div class="tickcross">
+                <input
+                  type="password"
+                  id="psd"
+                  placeholder="at least 8 character"
+                />
+                <span class="tick ptick"></span>
+              </div>
+              <span id="errorPsd" class="error"></span>
+            </div>
+            <!--  Button  -->
+            <button id="btn">Create Account</button>
+          </div>
+          <!--  footer  -->
+          <div class="footer">
+            Already have an account?<a href="#####">Login</a>
+          </div>
+        </div>
+      </div>
+    </form>
+    <script src="Script.js"></script>
+  </body>
+</html>
